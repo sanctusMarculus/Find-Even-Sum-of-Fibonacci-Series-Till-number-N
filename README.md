@@ -123,18 +123,6 @@ Yields each even Fibonacci number less than or equal to `limit`.
 - `limit` must be greater than or equal to `0`
 - invalid input raises `FibonacciInputError`
 
-## Why This Implementation?
 
-This repository is designed to feel like professional SWE work:
-
-- clean architecture
-- focused functions
-- explicit validation
-- tested behavior
-- simple developer experience
-
-## License
-
-This project is licensed under the terms in the `LICENSE` file.
 
 
